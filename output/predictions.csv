@@ -1,0 +1,40 @@
+Patient_ID,Hb,MCV,MCH,RDW,True_Diagnosis,Microcytic_Conf,Normocytic_Conf,Macrocytic_Conf,Predicted_Diagnosis,Confidence
+P01,8.2,68.0,21.0,18.5,Iron Deficiency,0.7638,0.33,0.33,Microcytic,0.7638
+P02,10.1,85.0,28.0,13.2,Chronic Disease,0.33,0.6211,0.33,Normocytic,0.6211
+P03,9.5,72.0,23.0,16.8,Iron Deficiency,0.6396,0.33,0.33,Microcytic,0.6396
+P04,8.9,95.0,32.0,14.1,B12 Deficiency,0.33,0.6298,0.33,Normocytic,0.6298
+P05,11.2,78.0,26.0,17.2,Thalassemia Trait,0.5943,0.33,0.33,Microcytic,0.5943
+P06,7.8,65.0,20.0,19.0,Iron Deficiency,0.85,0.33,0.33,Microcytic,0.85
+P07,10.5,88.0,29.0,13.8,Chronic Disease,0.33,0.6305,0.33,Normocytic,0.6305
+P08,9.0,102.0,34.0,12.9,B12 Deficiency,0.33,0.33,0.6303,Macrocytic,0.6303
+P09,12.5,76.0,25.0,15.5,Thalassemia Trait,0.15,0.33,0.33,Normocytic,0.33
+P10,8.5,70.0,22.0,17.9,Iron Deficiency,0.6966,0.33,0.33,Microcytic,0.6966
+P11,11.8,82.0,27.0,14.5,Chronic Disease,0.33,0.7025,0.33,Normocytic,0.7025
+P12,7.9,67.0,20.5,18.2,Iron Deficiency,0.85,0.33,0.33,Microcytic,0.85
+P13,10.2,98.0,31.0,13.5,B12 Deficiency,0.33,0.33,0.5,Macrocytic,0.5
+P14,9.8,74.0,24.0,16.9,Thalassemia Trait,0.6326,0.33,0.33,Microcytic,0.6326
+P15,8.8,69.0,21.5,18.8,Iron Deficiency,0.6534,0.33,0.33,Microcytic,0.6534
+P16,11.5,86.0,28.5,13.0,Chronic Disease,0.33,0.6296,0.33,Normocytic,0.6296
+P17,9.2,72.0,23.5,17.5,Iron Deficiency,0.6304,0.33,0.33,Microcytic,0.6304
+P18,8.4,100.0,33.0,13.8,B12 Deficiency,0.33,0.33,0.694,Macrocytic,0.694
+P19,10.8,80.0,26.5,14.9,Chronic Disease,0.6515,0.5951,0.33,Microcytic,0.6515
+P20,9.5,71.0,22.5,18.1,Iron Deficiency,0.6234,0.33,0.33,Microcytic,0.6234
+P21,12.0,75.0,25.5,16.0,Thalassemia Trait,0.15,0.33,0.33,Normocytic,0.33
+P22,8.1,66.0,20.8,18.9,Iron Deficiency,0.7942,0.33,0.33,Microcytic,0.7942
+P23,10.9,90.0,29.5,13.4,Chronic Disease,0.33,0.6304,0.33,Normocytic,0.6304
+P24,9.3,73.0,23.8,17.8,Iron Deficiency,0.6304,0.33,0.33,Microcytic,0.6304
+P25,8.7,68.0,21.2,18.4,Iron Deficiency,0.6663,0.33,0.33,Microcytic,0.6663
+P26,11.0,84.0,27.5,14.2,Chronic Disease,0.33,0.6135,0.33,Normocytic,0.6135
+P27,9.6,104.0,35.0,12.8,B12 Deficiency,0.33,0.33,0.6285,Macrocytic,0.6285
+P28,12.2,77.0,25.8,16.2,Thalassemia Trait,0.15,0.33,0.33,Normocytic,0.33
+P29,7.5,64.0,19.5,19.5,Iron Deficiency,0.85,0.33,0.33,Microcytic,0.85
+P31,8.3,106.0,36.0,13.0,B12 Deficiency,0.33,0.33,0.7364,Macrocytic,0.7364
+P32,9.1,110.0,37.0,12.5,B12 Deficiency,0.33,0.33,0.6293,Macrocytic,0.6293
+P33,10.0,96.0,32.0,13.8,B12 Deficiency,0.33,0.6293,0.5,Normocytic,0.6293
+P34,7.8,108.0,35.5,13.2,B12 Deficiency,0.33,0.33,0.85,Macrocytic,0.85
+P35,9.4,101.0,33.5,12.9,B12 Deficiency,0.33,0.33,0.6049,Macrocytic,0.6049
+P36,10.8,79.0,26.5,15.0,Borderline,0.6839,0.6275,0.33,Microcytic,0.6839
+P37,9.9,82.0,27.5,14.2,Borderline,0.33,0.6261,0.33,Normocytic,0.6261
+P38,11.5,76.0,25.0,14.8,Borderline,0.5621,0.33,0.33,Microcytic,0.5621
+P39,8.7,85.0,28.0,13.5,Borderline,0.33,0.6663,0.33,Normocytic,0.6663
+P40,10.2,95.0,30.0,14.5,Borderline,0.33,0.6298,0.33,Normocytic,0.6298
